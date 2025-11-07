@@ -1,0 +1,89 @@
+/*Global Selector*/
+*{
+    margin: 0%;
+    padding: 0%;
+box-sizing: border-box;
+font-family: 'poppins' ,sans-serif;
+}
+
+
+this is the root pseudo selection
+:root {
+    --Green-color: hsl(75, 94%, 57%);
+    --white-color: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+
+
+    --primary-green: green;
+
+
+    --default-font-size: 10px
+}
+
+
+body{
+    background-color: var(--grey-900);
+}
+.box{
+    background-color: var(--grey-800);
+width:30%;
+/* border: 2px solid red; */
+margin:45px auto;
+border-radius: 20px;
+
+padding: 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+}
+img{
+    width: 40px;
+    border-radius: 50px;
+}
+
+.First-div h2 {
+    color: var(--White);
+    font-size: 15px;
+}
+
+.first-div h6 {
+    color: var(--green);
+}
+
+.box p {
+    color: var(--White);
+    font-size: 8px;
+}
+
+.second-div {
+    /* border: 2px solid red; */
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+a {
+    /* border: 1px solid var(--White); */
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+    padding: 7px 0;
+    background-color: var(--Grey-700);
+    color: var(--White);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+a:hover {
+    color: var(--Grey-900);
+    background-color: var(--green);
+}
+
+
